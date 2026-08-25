@@ -36,8 +36,8 @@ This project is adapted from Salesforce's official DreamHouse LWC app and redesi
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/ss-sujalsharma/real-estate-crm-salesforce.git
-cd real-estate-crm-salesforce
+git clone https://github.com/GOVINDSANKAR38/Salesforce-CRM-Real-Estate
+cd Salesforce-CRM-Real-Estate
 
 ````
 
@@ -81,8 +81,4 @@ sf org open
 
 ```
 
----
-
-Let me know if you'd like the **entire `README.md` file rebuilt** or want to include **badges, screenshots, or live demo links**!
-```
 
